@@ -1,0 +1,6 @@
+ID,name, Email, Address, phoneNo, Username, Password
+4702,noor3,noor3@gmail.com,new addres3,34567,noor3,123,
+3236,NAZ,naz@gmail.com,istanbul,5443677231,naz,1234,
+2138,aydeniz,aydeniz@gmail.com,beylikdüzü,5324567152,aydeniz,123,
+1187,nurcan,nurcan@gmail.com,istanbul,5437689065,nurcan,123,
+185,ferhat ,ferhat,istanbul,8364,ferhat,123,

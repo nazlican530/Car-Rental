@@ -1,0 +1,6 @@
+ID, CustomerID, CustomerName, CustomerPhoneNo, CustomerAddress, CustomerMail, VehicleID, VehicleNo, VehıclePrice/day, IssueDate, OrderDate, Total Days, TotalPrice
+2666,3236,NAZ,5443677231,istanbul,naz@gmail.com,4311,30 naz 34,950,00,28 12 2023,30 12 2023,2,₺1900.0
+4679,773,bernaa,5432678912,beylikdüzü,berna@gmail.com,4311,30 naz 34,950,00,29 12 2023,10 01 2024,12,₺11400.0
+778,1382,ayşe,5436789809,istanbul,ayşe@gmail.com,1951,30 naz 24,700,00,29 12 2023,30 12 2023,1,₺700.0
+3767,1187,nurcan,5437689065,istanbul,nurcan@gmail.com,1951,30 naz 24,700,00,29 12 2023,31 12 2023,2,₺1400.0
+2444,185,ferhat ,8364,istanbul,ferhat,1289,30 naz 24,800,00,29 12 2023,30 12 2023,1,₺800.0
